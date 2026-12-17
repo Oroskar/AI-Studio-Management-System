@@ -1,0 +1,19 @@
+flowchart TB
+  User["Owner · Hebrew / RTL interface"] --> UI["React + TypeScript
+Local browser workspace"]
+  UI --> API["FastAPI · validated session + CSRF
+Typed business services"]
+  API --> Data[("SQLite WAL
+Integer money · audit trail")]
+  API --> Agent["Grounded assistant orchestrator
+Rules + validated local model proposals"]
+  Agent --> Model["Ollama + Qwen3:4b
+Loopback inference only"]
+  API --> Media["Tesseract · Whisper-small · FFmpeg
+Local extraction; reviewable drafts"]
+  API --> Backup["Consistent snapshot → encrypted archive
+Restore to a new directory + verify"]
+  classDef base fill:#14243b,color:#edf3fa,stroke:#6a8bac;
+  classDef local fill:#e3f3ed,color:#15382d,stroke:#6aab92;
+  class User,UI,API,Data,Agent base;
+  class Model,Media,Backup local;

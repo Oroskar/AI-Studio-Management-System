@@ -1,0 +1,11 @@
+flowchart LR
+  A["Hebrew request + validated UI context"] --> B["Resolve intent + relevant records"]
+  B --> C{"Missing or ambiguous?"}
+  C -- Yes --> D["Ask a focused clarification"]
+  C -- No --> E["Allowlisted typed proposal"]
+  E --> F["Validate identity, arguments and business state"]
+  F --> G{"Read or mutation?"}
+  G -- Read --> H["Grounded answer / real navigation"]
+  G -- Mutation --> I["Editable owner preview + required confirmation"]
+  I --> J["Recheck state → atomic transaction"]
+  J --> K["Audit + stored result + safe retry"]

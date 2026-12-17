@@ -1,0 +1,76 @@
+{
+  "snapshot_date": "2026-12-16",
+  "portfolio_prepared": "2026-12-17",
+  "provenance": "Aggregate values transcribed from saved local evaluation reports. Test cases were implementation-authored, not an external certification.",
+  "automated_tests": {
+    "backend_passed": 130,
+    "browser_scenarios_passed": 29,
+    "failed": 0,
+    "packaging_source_copy_backend_rerun": {
+      "date": "2026-12-17",
+      "passed": 130,
+      "failed": 0,
+      "scope": "sanitized private source; source-generated fictional receipt fixture"
+    }
+  },
+  "known_app_regressions": {
+    "original": {
+      "passed": 141,
+      "total": 141,
+      "median_seconds": 0.0066,
+      "p95_seconds": 0.0143
+    },
+    "upgrade": {
+      "passed": 71,
+      "total": 71,
+      "median_seconds": 0.0074,
+      "p95_seconds": 0.0198
+    },
+    "combined": {
+      "passed": 212,
+      "total": 212
+    },
+    "scope": "Guarded authenticated application routing. These timings exclude neural-model inference and voice transcription."
+  },
+  "first_held_out": {
+    "original": {
+      "passed": 59,
+      "total": 61,
+      "percent": 96.72
+    },
+    "upgrade": {
+      "passed": 22,
+      "total": 24,
+      "percent": 91.67
+    },
+    "scope": "Separate first-run holdouts within implementation-authored fixtures. They became known after inspection; later tuned scores are regressions, not new unseen accuracy."
+  },
+  "raw_local_model": {
+    "model": "qwen3:4b",
+    "passed": 10,
+    "total": 12,
+    "median_seconds": 1.065
+  },
+  "synthetic_voice": {
+    "passed": 6,
+    "total": 7,
+    "word_error_rate": 0.131,
+    "median_transcription_seconds": 2.012
+  },
+  "printed_ocr_checks": {
+    "passed": 7,
+    "total": 7,
+    "seconds": 0.166
+  },
+  "hardware_acceptance": {
+    "physical_phone": false,
+    "target_mac": false,
+    "physical_printer": false
+  },
+  "recurring_service_cost_ils": 0,
+  "limits": [
+    "No arbitrary-Hebrew accuracy guarantee",
+    "No real handwriting/camera/noisy-speech accuracy claim",
+    "No independently certified production or security readiness"
+  ]
+}

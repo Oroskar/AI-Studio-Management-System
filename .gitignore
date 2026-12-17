@@ -1,0 +1,27 @@
+# Showcase allowlist is reviewed separately. Never add runtime artifacts.
+.DS_Store
+*.log
+.env*
+*.sqlite*
+*.db
+*.backup
+*.export
+*.recovery-key
+*.pem
+*.key
+*.p12
+*.crt
+*.dmg
+*.pkg
+*.app/
+*.bin
+*.gguf
+*.onnx
+*.safetensors
+node_modules/
+.venv/
+data/
+dist/
+output/
+test-results/
+playwright-report/
